@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/css/style.css">
+  <title>Search Listings by Neighborhood</title>
+</head>
+<body>
+<h3>Search Listings by Neighborhood</h3>
+
+{{#if error}}
+  <p class="error-msg">{{error}}</p>
+{{/if}}
+
+<form action="/api/airbnb/search-neighborhood" method="POST" class="add-form">
+  <label for="neighborhood">Neighborhood:</label>
+  <input type="text" id="neighborhood" name="neighborhood" required>
+  <button type="submit">Search</button>
+</form>
+
+{{#if listings}}
+<table>
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>Name</th>
+      <th>Neighborhood</th>
+      <th>Price</th>
+      <th>Thumbnail</th>
+    </tr>
+  </thead>
+  <tbody>
+    {{#each listings}}
+    <tr class="card-row">
+      <td>{{this.id}}</td>
+      <td>{{this.NAME}}</td>
+      <td>{{this.neighbourhood}}</td>
+      <td>{{this.price}}</td>
+      <td>
+        {{#if this.thumbnail}}
+          <img src="{{this.thumbnail}}" alt="Thumbnail" width="150">
+        {{else}}
+          N/A
+        {{/if}}
+      </td>
+    </tr>
+    {{/each}}
+  </tbody>
+</table>
+{{/if}}
+
+</body>
+</html>

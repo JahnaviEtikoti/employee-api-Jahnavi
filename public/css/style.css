@@ -1,0 +1,214 @@
+/* ---------- GLOBAL PAGE STYLE ---------- */
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #ffecd2, #fcb69f);
+  margin: 0;
+  padding: 30px;
+  color: #333;
+}
+
+/* Page header */
+h1 {
+  text-align: center;
+  font-size: 38px;
+  margin-bottom: 25px;
+  color: #ffffff;
+  font-weight: 700;
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.35);
+}
+
+h3 {
+  text-align: center;
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: #ffffff;
+  font-weight: 600;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.25);
+}
+/* ---------- TABLE STYLING ---------- */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  overflow: hidden;
+  border-radius: 14px;
+  background-color: rgba(255, 255, 255, 0.92);
+  box-shadow: 0 10px 32px rgba(0, 0, 0, 0.25);
+}
+
+/* Header styling */
+th {
+  background: linear-gradient(135deg, #ff6f91, #ff9671);
+  color: white;
+  padding: 15px;
+  font-size: 17px;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+/* Table cells */
+td {
+  padding: 12px 14px;
+  font-size: 16px;
+}
+
+/* Even & odd rows for soft contrast */
+tr:nth-child(even) {
+  background-color: #ffe5ef;
+}
+tr:nth-child(odd) {
+  background-color: #fff6fc;
+}
+
+/* Smooth hover */
+tr:hover {
+  background-color: #ffd4ea;
+  transition: 0.3s ease;
+  cursor: pointer;
+}
+
+/* ---------- CARD STYLE (if needed anywhere) ---------- */
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 16px;
+  margin: 15px auto;
+  width: 90%;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* ---------- BUTTON STYLE (for your search, delete, add etc.) ---------- */
+button, .btn {
+  background: #ff6f91;
+  color: white;
+  padding: 10px 18px;
+  font-size: 15px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  margin: 8px 0;
+  transition: 0.3s;
+}
+
+button:hover, .btn:hover {
+  background: #ff4f78;
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+  color: #34495e;
+}
+
+input {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+}
+
+
+input:focus {
+  border-color: #ff4f78;
+  box-shadow: 0 0 5px rgba(255, 79, 120, 0.4);
+}
+
+.add-form {
+  max-width: 500px;
+  margin: 30px auto;
+  padding: 25px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #f7b733, #fc4a1a);
+  color: #fff;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  font-family: Arial, sans-serif;
+}
+
+.add-form h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.add-form label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+.add-form input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+  margin-top: 5px;
+  font-size: 16px;
+}
+
+.add-form button {
+  margin-top: 20px;
+  width: 100%;
+  padding: 12px;
+  background-color: #4caf50;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.add-form button:hover {
+  background-color: #45a049;
+  transform: translateY(-2px);
+}
+
+.success-msg {
+  background-color: #4caf50;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 8px;
+  text-align: center;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+/* Highlighted search result row */
+.card-row {
+  background: linear-gradient(135deg, #ffe5ef, #fff6fc);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  border-radius: 12px;
+  transition: transform 0.3s, background 0.3s;
+}
+
+.card-row:hover {
+  background: #ffd4ea;
+  transform: translateY(-3px);
+}
+
+.card-row td {
+  padding: 12px 15px;
+  text-align: center;
+}
+
+.card-row img {
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+.error-msg {
+  background-color: #ff4f78;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 8px;
+  text-align: center;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
